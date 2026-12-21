@@ -30,7 +30,7 @@ It is also a **learning project**. The owner is learning to code by building it 
 - **Date:** December 21, 2026
 - **Repo:** `kestroll/student_calandar` on GitHub
 - **State:** Empty. Only this file exists. No code yet.
-- **Experience level:** Not recorded yet. Fill this in: ______
+- **Experience level:** Low (beginner). Explain new ideas simply and go one small step at a time.
 
 ## Roadmap
 
@@ -62,4 +62,4 @@ Check off each step when it works and has been pushed.
 
 | Date | What we did |
 |---|---|
-| 2026-12-21 | Linked the repo (it was empty), chose HTML/CSS/JS, wrote this handoff and roadmap. |
+| 2026-12-21 | Linked the repo (it was empty), chose HTML/CSS/JS, wrote this handoff and roadmap. Recorded experience level as low. |
